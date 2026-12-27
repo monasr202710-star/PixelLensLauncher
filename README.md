@@ -6,7 +6,11 @@
 
 ## تحميل التطبيق (APK)
 
-اذهب إلى صفحة **[Releases](../../releases/latest)** وحمّل ملف **`PixelLensLauncher-debug.apk`** (حجم ~16 MB)، ثم:
+اضغط مباشرة لتحميل ملف التثبيت **`PixelLensLauncher-debug.apk`** (حجم ~16 MB):
+
+**[⬇️ تحميل PixelLensLauncher-debug.apk](https://github.com/monasr202710-star/PixelLensLauncher/raw/main/release/PixelLensLauncher-debug.apk)**
+
+ثم:
 1. افتح الملف على موبايل **Google Pixel**.
 2. لو ظهر تنبيه **Install unknown apps**، فعّل السماح للمتصفح/مدير الملفات واضغط **Install**.
 3. افتح **PixelLens Launcher** → انتقل لصفحة **فاحص الجهاز** → اضغط **إعدادات الشاشة الرئيسية** → اختر **PixelLens Launcher**.
